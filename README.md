@@ -68,9 +68,9 @@ Become an AI Engineer and build intelligent real-world applications.
 
 ## 🌐 Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/bavanapg13)
+Linkedin: [LinkedIn](https://www.linkedin.com/in/bavanapg13)
 
-Email: your-email@example.com
+Email: unstoppablebavana2006@gmail.com
 
 ---
 
